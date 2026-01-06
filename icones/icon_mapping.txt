@@ -1,0 +1,79 @@
+# Icon mapping file for WinS3Commander
+# Format: extension,icon_filename (without .png)
+# Lines starting with # are comments
+
+# Folders
+folder,File_Explorer_23583
+folder_empty,filesystems_thefolder_636
+folder_locked,filesystems_alockedfolder_644
+folder_network,filesystems_network_server_database_630
+
+# Documents
+docx,docx_win-256_32_35918
+doc,docx_win-256_32_35918
+pdf,file_type_pdf_icon_130274
+txt,fileinterfacesymboloftextpapersheet_79740
+log,file_log_format_type_icon_134704
+
+# Spreadsheets
+xlsx,xlsx_win-256_32_35885
+xls,file_type_excel_icon_130611
+csv,file_csv_format_type_icon_134696
+
+# Presentations
+pptx,file_type_powerpoint_icon_130245
+ppt,file_type_powerpoint_icon_130245
+
+# Images
+jpg,jpg_filetype_icon_177533
+jpeg,jpg_filetype_icon_177533
+png,1485481352-26_78627
+bmp,file_bmp_format_type_icon_134697
+ico,file_ico_format_type_icon_134725
+psd,file_type_photoshop_icon_130268
+ai,file_type_ai_icon_130757
+
+# Audio
+mp3,file_audio_mp3_15035
+wav,file_music_15462
+ogg,file_music_15462
+flac,file_music_15462
+m4a,file_music_15462
+
+# Video
+mp4,file-video-icon_34427
+avi,file-video-icon_34427
+mkv,file-video-icon_34427
+mov,file-video-icon_34427
+wmv,file-video-icon_34427
+
+# Archives
+zip,file_compressziparchiv_archivo_1587
+rar,file_compressziparchiv_archivo_1587
+7z,file_compressziparchiv_archivo_1587
+tar,file_compressziparchiv_archivo_1587
+gz,file_compressziparchiv_archivo_1587
+
+# Code
+ps1,powershell_folder_icon_250656
+php,file_type_php_icon_130266
+html,html_filetype_icon_177535
+htm,html_filetype_icon_177535
+json,json_filetype_icon_177531
+xml,xml_filetype_icon_177509
+bat,BAT_File_22641
+
+# System
+exe,exe_filetype_icon_177539
+msi,file_msi_format_type_icon_134720
+iso,CD_22650
+apk,apk_icon-icons.com_64172
+
+# Docker
+dockerfile,file_type_docker_icon_130643
+
+# Default file icon
+default,1485481401-1_78612
+
+# Trash
+trash,filesystems_garbage_full_670

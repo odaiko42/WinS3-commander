@@ -1,0 +1,11 @@
+﻿{
+    "buckets": [
+        {
+            "name": "my-bucket",
+            "endpoint": "s3.amazonaws.com",
+            "region": "us-east-1",
+            "accessKey": "YOUR_ACCESS_KEY",
+            "secretKey": "YOUR_SECRET_KEY"
+        }
+    ]
+}
